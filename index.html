@@ -120,6 +120,15 @@
             title="System Reboot">
             <span class="status-dot"></span> Available for Tinkering
           </div>
+
+          <!-- Mobile Quick Links & Resume (Fast Access) -->
+          <div class="mobile-hero-socials pixel-font">
+            <a href="./assets/files/Nikhil_Nair_Resume.pdf" target="_blank" class="mobile-link-btn resume-btn-distinct">[ Resume ]</a>
+            <a href="https://github.com/icebelly29" target="_blank" class="mobile-link-btn">[ GitHub ]</a>
+            <a href="https://www.linkedin.com/in/nikhilnair29/" target="_blank" class="mobile-link-btn">[ LinkedIn ]</a>
+            <a href="https://x.com/nikhilnair64" target="_blank" class="mobile-link-btn">[ X / Twitter ]</a>
+            <a href="https://www.instagram.com/nikhiln.ino/" target="_blank" class="mobile-link-btn">[ Instagram ]</a>
+          </div>
         </div>
 
         <div class="hero-graphic multi-term">
@@ -188,43 +197,24 @@
             </div>
           </div>
 
-          <!-- Terminal 2: ASCII Pill (Interests) -->
-          <div class="terminal-widget term-window term-pill magnetic-hover">
+          <!-- Terminal 2: ASCII 3D Globe (Reference: adamsky/globe) -->
+          <div class="terminal-widget term-window term-pill term-globe magnetic-hover">
             <div class="term-header">
               <span class="term-btn red" onclick="denyPillClose(this)"></span><span class="term-btn yellow"></span><span
                 class="term-btn green"></span>
-              <span class="term-title">[ ROOT_ACCESS ]</span>
+              <span class="term-title">[ GLOBE_ORBIT // 3D ]</span>
             </div>
-            <div class="term-body">
-              <div class="ascii-pill-container" id="ascii-container">
-                <div class="ascii-pill" id="ascii-pill">
-                  <div class="pill-half top-half">
-                    <pre>
-   ▄▄████▄▄   
- ▄██████████▄ 
- ████████████ 
- ████████████ 
- ████████████ </pre>
-                  </div>
-                  <div class="pill-content pixel-font">
-                    <ul>
-                      <li>> AI/ML</li>
-                      <li>> Web Dev</li>
-                      <li>> Embedded</li>
-                      <li>> F1 Racing</li>
-                      <li>> Running</li>
-                      <li>> Weights</li>
-                    </ul>
-                  </div>
-                  <div class="pill-half bottom-half">
-                    <pre>
- ░░░░░░░░░░░░ 
- ░░░░░░░░░░░░ 
- ░░░░░░░░░░░░ 
- ▀░░░░░░░░░░▀ 
-   ▀▀░░░░▀▀   </pre>
-                  </div>
-                </div>
+            <div class="term-body globe-term-body">
+              <div class="globe-hud top-hud pixel-font">
+                <span id="globe-coords">LAT: 28.6°N  LON: 77.2°E</span>
+              </div>
+              <div class="globe-canvas-wrapper" id="globe-wrapper" title="Click and drag to rotate the globe">
+                <canvas id="globe-canvas" class="globe-canvas"></canvas>
+              </div>
+              <div class="globe-hud bottom-hud pixel-font">
+                <button type="button" id="globe-spin-toggle" class="globe-ctrl-btn active" title="Toggle Auto-Spin">[SPIN: ON]</button>
+                <button type="button" id="globe-target-btn" class="globe-ctrl-btn" title="Cycle Target Coordinates">[TARGET: CITIES]</button>
+                <button type="button" id="globe-reset-btn" class="globe-ctrl-btn" title="Reset Orientation">[RESET]</button>
               </div>
             </div>
           </div>
@@ -654,6 +644,9 @@
 
   <!-- Neko Cat integration -->
   <script src="./assets/js/oneko.js"></script>
+  <!-- 3D ASCII Globe texture & logic (Reference: adamsky/globe) -->
+  <script src="./assets/js/earth-texture.js"></script>
+  <script src="./assets/js/globe.js"></script>
   <!-- Custom JS with canvas logic -->
   <script src="./assets/js/script.js"></script>
 </body>
